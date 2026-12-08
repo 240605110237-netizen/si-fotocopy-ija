@@ -1,0 +1,7 @@
+PERBAIKAN LOGIN LARAGON
+1. Salin reset_admin.php ke C:\laragon\www\si-fotocopy-ija-laragon-fixed\
+2. Jalankan http://localhost/si-fotocopy-ija-laragon-fixed/reset_admin.php
+3. Klik Pulihkan akun admin
+4. Login admin / admin123
+5. Hapus reset_admin.php setelah berhasil login; ganti password sementara.
+Jika nama folder Anda berbeda, sesuaikan URL.
